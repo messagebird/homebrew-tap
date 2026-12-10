@@ -5,21 +5,21 @@
 class Bird < Formula
   desc "Operate the Bird platform from a shell, script, or AI agent"
   homepage "https://bird.com/cli"
-  version "0.205.0"
+  version "0.206.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://cli.bird.com/releases/v0.205.0/bird-darwin-amd64.tar.gz"
-      sha256 "ccf8d83146ae6aa0e799204875241af1c2fd3dfc75d45f355c3868fb401a3a87"
+      url "https://cli.bird.com/releases/v0.206.0/bird-darwin-amd64.tar.gz"
+      sha256 "dcb76dae3909acbabf202a0c91a8c804e1928466b50291804289be72e8d55d8a"
 
       define_method(:install) do
         bin.install "bird"
       end
     end
     if Hardware::CPU.arm?
-      url "https://cli.bird.com/releases/v0.205.0/bird-darwin-arm64.tar.gz"
-      sha256 "4e8b63cf77ec4d94ccb47c5cbfca3013d136d19cb5a996df9d0bdac63e7c8dce"
+      url "https://cli.bird.com/releases/v0.206.0/bird-darwin-arm64.tar.gz"
+      sha256 "825eea1101d851859ee1d137d37b9d5fd0b401a653e96218c0555866cb01f862"
 
       define_method(:install) do
         bin.install "bird"
@@ -29,16 +29,16 @@ class Bird < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://cli.bird.com/releases/v0.205.0/bird-linux-amd64.tar.gz"
-      sha256 "da248e27f1921ea333fb79be8bfd0e99715f7e8d078b374bdbd368de191e4255"
+      url "https://cli.bird.com/releases/v0.206.0/bird-linux-amd64.tar.gz"
+      sha256 "8f1a015baf544f5d1f1352ca534e390071fa97202035620991a7e95753d57dde"
 
       define_method(:install) do
         bin.install "bird"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://cli.bird.com/releases/v0.205.0/bird-linux-arm64.tar.gz"
-      sha256 "2ca92077745539610c8b4073774003fb7a5a219fc61a77481467c8bdfe2900c6"
+      url "https://cli.bird.com/releases/v0.206.0/bird-linux-arm64.tar.gz"
+      sha256 "8b3979913192d28e22b38a31800a7af5e06f37fb690a3ab92fa2cf96947a85cf"
 
       define_method(:install) do
         bin.install "bird"
